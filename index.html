@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astro Doge — Beyond the Moon</title>
+<style>
+body {margin:0; font-family:'Helvetica Neue',Arial,sans-serif; color:#E6F0FF; background:#000;}
+.bg {position:fixed; inset:0; background-size:cover; background-position:center; z-index:-1;}
+.container {max-width:1100px; margin:auto; padding:30px;}
+h1 {font-size:44px; margin:0;}
+h2 {margin:0 0 15px 0;}
+.btn {background:#3EA6FF; color:#fff; padding:10px 16px; border-radius:10px; text-decoration:none; font-weight:bold; display:inline-block; margin-right:10px;}
+section {background:rgba(255,255,255,0.05); padding:20px; border-radius:12px; margin-bottom:20px;}
+@media (max-width:900px){h1{font-size:30px;}}
+</style>
+</head>
+<body>
+<div id="bg" class="bg"></div>
+<div class="container">
+  <header><h1>Astro Doge</h1><p>Beyond the Moon — A Solana Meme Token</p></header>
+  <section>
+    <h2>About</h2>
+    <p>Astro Doge (ASD) is a Solana-based meme token representing courage, freedom, and community. Built for transparency, with mint and freeze authorities revoked and liquidity locked for 365 days.</p>
+  </section>
+  <section>
+    <h2>Tokenomics</h2>
+    <ul>
+      <li>Ticker: ASD</li>
+      <li>Total Supply: 10,000,000</li>
+      <li>Decimals: 6</li>
+      <li>Tax: 0%</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Roadmap</h2>
+    <ol>
+      <li>Phase 1: Launch — Token creation, liquidity lock</li>
+      <li>Phase 2: Community Build — Meme campaigns</li>
+      <li>Phase 3: Exchange Expansion — Listings</li>
+      <li>Phase 4: Astroverse — NFT and partnerships</li>
+    </ol>
+  </section>
+  <section>
+    <h2>Join the Mission</h2>
+    <p>Join the Astro Doge crew and explore the Solana galaxy together!</p>
+    <a href="#" class="btn">Join Telegram</a>
+    <a href="#" class="btn">Follow on X</a>
+  </section>
+  <footer><p>© Astro Doge 2025 — Powered by Solana — "Beyond the Moon"</p></footer>
+</div>
+<script>
+function setBg() {
+  var bg = document.getElementById('bg');
+  if (window.innerWidth <= 900) bg.style.backgroundImage = "url('astrodoge_bg_mobile.png')";
+  else bg.style.backgroundImage = "url('astrodoge_bg_pc.png')";
+}
+window.addEventListener('resize', setBg);
+setBg();
+</script>
+</body>
+</html>
